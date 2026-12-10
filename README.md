@@ -11,6 +11,11 @@ It is designed as a professional gallery manager with high performance, an elega
 
 ---
 
+<img width="1365" height="734" alt="Screenshot 2026-12-10 132413" src="https://github.com/user-attachments/assets/e0c36489-33aa-442d-9834-4c142b2b9c53" />
+<img width="1365" height="732" alt="Screenshot 2026-12-10 132424" src="https://github.com/user-attachments/assets/cf514c71-34c0-4e3e-9cb2-fb0120f30219" />
+---
+
+
 ## 🚀 Key Features
 
 - 🧠 Thumbnail Generation via OpenCV
